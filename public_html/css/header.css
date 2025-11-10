@@ -1,0 +1,42 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background: #000;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar nav a {
+  color: var(--light);
+  margin-left: 20px;
+  text-decoration: none;
+}
+.navbar nav a:hover {
+  color: var(--accent);
+}
+/* === Logo Styling === */
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.logo img {
+  height: 70px;
+  width: auto;
+  border-radius: 10px;
+  filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.5));
+  transition: all 0.3s ease;
+}
+
+/* Subtle hover animation */
+.logo img:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0 0 15px rgba(212, 175, 55, 0.7));
+}
+

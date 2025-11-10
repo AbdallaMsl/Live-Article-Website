@@ -1,0 +1,95 @@
+/* ========== Admin Add Article Page ========== */
+body {
+  background-color: #0f0f0f;
+  font-family: "Poppins", sans-serif;
+  color: #f1f1f1;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  color: #d4af37; /* soft gold */
+  margin-top: 40px;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+form {
+  max-width: 700px;
+  margin: 40px auto;
+  background: #1a1a1a;
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(212,175,55,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+label {
+  color: #d4af37;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+select,
+textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #333;
+  border-radius: 10px;
+  background: #222;
+  color: #f1f1f1;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #999;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #d4af37;
+  outline: none;
+  box-shadow: 0 0 10px rgba(212,175,55,0.3);
+}
+
+/* Dropdown (Category) */
+select {
+  appearance: none;
+  background: #222 url("data:image/svg+xml;utf8,<svg fill='gold' height='18' viewBox='0 0 24 24' width='18' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>") no-repeat right 12px center;
+  background-size: 14px;
+  cursor: pointer;
+}
+
+/* Button */
+button {
+  background: linear-gradient(135deg, #d4af37, #c19b2e);
+  color: #000;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #e0c065, #d4af37);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(212,175,55,0.3);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  form {
+    padding: 25px;
+    margin: 20px;
+  }
+}
